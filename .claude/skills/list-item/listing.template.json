@@ -1,0 +1,40 @@
+{
+  "sku": "2026-11-29-example-item",
+  "title": "Brand Model Key Spec Variant - Tested Working",
+  "condition": "USED_EXCELLENT",
+  "condition_description": "Light scuff on the top left corner (see photo 6). Fully tested.",
+  "category_id": "000000",
+  "brand": "Brand",
+  "mpn": "ABC-123",
+  "aspects": {
+    "Brand": ["Brand"],
+    "Model": ["Model"],
+    "Color": ["Black"]
+  },
+  "description_html": "<p><b>Brand Model</b> in excellent used condition.</p><ul><li>Tested and working</li><li>Includes: power cable</li><li>Not included: original box</li></ul><p>Flaws: light scuff on top left corner (photo 6).</p><p>Ships within 2 business days from Minneapolis, MN, carefully packed. Please see all photos, which are part of the description. Feel free to message with any questions!</p>",
+  "photos": ["photos/01.jpg", "photos/02.jpg"],
+  "image_urls": [],
+  "quantity": 1,
+
+  "format": "FIXED_PRICE",
+  "price": 89.99,
+  "best_offer": true,
+  "auto_decline_below": 72.00,
+  "auto_accept_at": null,
+
+  "_auction_fields_used_when_format_is_AUCTION": "start_price, reserve_price (optional), buy_it_now_price (optional), duration (DAYS_3/5/7/10)",
+  "start_price": null,
+  "reserve_price": null,
+  "duration": "DAYS_7",
+
+  "package": {
+    "weight": {"value": 3, "unit": "POUND"},
+    "dimensions": {"length": 12, "width": 10, "height": 6, "unit": "INCH"}
+  },
+  "merchant_location_key": "mpls-55410",
+  "policies": {
+    "fulfillment": "FROM_SELLER_PROFILE",
+    "return": "FROM_SELLER_PROFILE",
+    "payment": "FROM_SELLER_PROFILE"
+  }
+}
