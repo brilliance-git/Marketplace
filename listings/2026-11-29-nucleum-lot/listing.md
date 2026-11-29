@@ -9,7 +9,8 @@
 - Nucleum: Gibraltar expansion (2026)
 - Nucleum: Energy Research Institute expansion
 - 3D-printed "Nucleum All Expansions Organizer" (MakerWorld model 2890328)
-- Condition: played once, 100% complete
+- Condition: played once, 100% complete; smoke-free, pet-free home
+- Packing: all 4 original boxes included. Organizer holds nearly everything in the base box; the Saxony + Australia boards are in a second box; Gibraltar is still in its own box (not yet in the organizer)
 
 ## Pricing
 | | Price |
