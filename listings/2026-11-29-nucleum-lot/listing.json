@@ -1,0 +1,37 @@
+{
+  "sku": "2026-11-29-nucleum-lot",
+  "title": "Nucleum Board Game + Australia, Gibraltar, Energy Research Institute + Organizer",
+  "condition": "USED_EXCELLENT",
+  "condition_description": "Played once. 100% complete. Boxes and components in like-new condition.",
+  "category_id": "180349",
+  "brand": "Board & Dice",
+  "aspects": {
+    "Brand": ["Board & Dice"],
+    "Game Title": ["Nucleum"],
+    "Type": ["Board Game"],
+    "Genre": ["Strategy"],
+    "Number of Players": ["1-4"],
+    "Age Level": ["14+"],
+    "Playing Time": ["60-150 min"],
+    "Features": ["Expansion Pack"]
+  },
+  "description_html": "<p><b>Nucleum complete collection: base game + 3 expansions + 3D-printed organizer.</b> Played exactly once and 100% complete. Everything is in like-new condition.</p><p><b>Included:</b></p><ul><li>Nucleum base game (Board &amp; Dice)</li><li>Nucleum: Australia expansion</li><li>Nucleum: Gibraltar expansion (2026)</li><li>Nucleum: Energy Research Institute expansion</li><li>3D-printed organizer insert built for the base game + all expansions (MakerWorld \"Nucleum All Expansions Organizer\"), which makes setup and teardown much faster</li></ul><p>Nucleum is a heavy economic/network-building euro by Simone Luciani and D&aacute;vid Turczi. 1&ndash;4 players, 60&ndash;150 minutes, ages 14+.</p><p>Ships within 2 business days from Minneapolis, MN, carefully packed. Please see all photos, which are part of the description. Feel free to message with any questions!</p>",
+  "photos": [],
+  "image_urls": [],
+  "quantity": 1,
+  "format": "FIXED_PRICE",
+  "price": 135.00,
+  "best_offer": true,
+  "auto_decline_below": 110.00,
+  "auto_accept_at": null,
+  "package": {
+    "weight": {"value": 9, "unit": "POUND"},
+    "dimensions": {"length": 14, "width": 14, "height": 10, "unit": "INCH"}
+  },
+  "merchant_location_key": "mpls-55410",
+  "policies": {
+    "fulfillment": "TBD",
+    "return": "TBD",
+    "payment": "TBD"
+  }
+}
